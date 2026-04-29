@@ -1,20 +1,29 @@
 # ActiveReconLite
-A basic TCP port scanner.
+
+A TCP connect scanner written in Python. It scans an IPv4 address for open ports, grabs banners where they are available, and supports concurrent scanning, port range selection, and output to file. This is a capstone project to evidence understanding in Python scripting and TCP connect scanning.
+
+## Usage
+
+```bash
+python3 activereconlite.py <ipv4_address> [-p PORTS] [-o OUTPUT] [-v] [-y]
+```
+
+**Examples:**
+```bash
+python3 activereconlite.py 192.168.1.1
+python3 activereconlite.py 192.168.1.1 -p 80-443
+python3 activereconlite.py 192.168.1.1 -p 22 -o results.txt
+```
+
+## Requirements
+
+Python 3.7+
 
 ## Installation
-To run the port scanner please follow the instructions below.
 
-### Prerequisites
-Ensure you have **Python 3.7+** installed.
-
-1. Clone the repository
 ```bash
 git clone https://github.com/mbeardwell/active-recon-lite.git
 cd active-recon-lite
-```
-
-2. Run the program
-```bash
 python3 activereconlite.py -h
 ```
 
